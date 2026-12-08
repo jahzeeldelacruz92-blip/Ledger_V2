@@ -1,4 +1,4 @@
-const CACHE_NAME = 'everyday-ledger-mobile-v1';
+const CACHE_NAME = 'everyday-ledger-mobile-v2';
 const CORE_FILES = ['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png', './icons/ledger-192.png', './icons/ledger-512.png'];
 
 self.addEventListener('install', event => {

@@ -1,6 +1,6 @@
 # Everyday Ledger for iPhone and iPad
 
-This folder is a mobile PWA build of the existing Everyday Ledger tracker. It keeps the same transaction, database, tracking, budget, accounts, savings, records, KPI, import, and export features. The mobile build adds iOS home-screen metadata, safe-area spacing, a horizontally scrollable bottom navigation bar, and offline caching.
+This folder is a mobile PWA build of the existing Everyday Ledger tracker. It keeps the same transaction, database, tracking, budget, accounts, savings, records, KPI, import, and export features. The mobile build adds iOS home-screen metadata, safe-area spacing, a horizontally scrollable bottom navigation bar, labeled two-column transaction cards for tables on narrow screens, and offline caching.
 
 ## Install on iPhone or iPad
 
