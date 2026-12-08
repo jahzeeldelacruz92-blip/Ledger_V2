@@ -1,0 +1,17 @@
+# Everyday Ledger for iPhone and iPad
+
+This folder is a mobile PWA build of the existing Everyday Ledger tracker. It keeps the same transaction, database, tracking, budget, accounts, savings, records, KPI, import, and export features. The mobile build adds iOS home-screen metadata, safe-area spacing, a horizontally scrollable bottom navigation bar, and offline caching.
+
+## Install on iPhone or iPad
+
+1. Publish the contents of this folder to a static HTTPS host. The host must serve `index.html`, `manifest.webmanifest`, `sw.js`, and the `icons` folder from the same directory.
+2. On the iPhone/iPad, open the HTTPS address in Safari.
+3. Tap **Share**, choose **Add to Home Screen**, then tap **Add**.
+
+The app saves its data in that browser's local storage. It does not synchronize to the desktop copy or Google Sheets automatically. The app password is a local screen lock and does not encrypt the stored finance data.
+
+## Notes
+
+- This is an installable web app, not a signed native iOS `.ipa` package. Native iOS builds require Apple signing credentials and Apple build tooling.
+- The app currently includes all existing tracker features; it does not connect to a Google account.
+- For backup or transfer, use the Excel export/import features in Admin.
