@@ -53,6 +53,32 @@
       .data-table tfoot tr.total-row th:first-child{font-size:12px}
       .data-table tfoot tr.total-row th:last-child:empty{display:none}
     }
+      @media(max-width:680px){
+      #transactionForm .form-grid>.field{min-width:0}
+      #transactionForm input[type="date"]{display:block;width:100%;min-width:0;max-width:100%;padding-left:8px;padding-right:8px;font-size:16px;-webkit-appearance:none;appearance:none}
+      #trackingPage .table-scroll,#budgetPage .table-scroll{overflow-x:auto;overflow-y:hidden;padding:0 0 10px;-webkit-overflow-scrolling:touch;}
+      #trackingPage .tracking-group-table,#budgetPage .budget-group-table{display:table;width:100%;table-layout:fixed;border-collapse:collapse;border-spacing:0;}
+      #trackingPage .tracking-group-table{min-width:650px!important;}
+      #trackingPage .tracking-group-table th:nth-child(1),#trackingPage .tracking-group-table td:nth-child(1){width:23%}
+      #trackingPage .tracking-group-table th:nth-child(2),#trackingPage .tracking-group-table td:nth-child(2){width:16%}
+      #trackingPage .tracking-group-table th:nth-child(3),#trackingPage .tracking-group-table td:nth-child(3){width:16%}
+      #trackingPage .tracking-group-table th:nth-child(4),#trackingPage .tracking-group-table td:nth-child(4){width:22%}
+      #trackingPage .tracking-group-table th:nth-child(5),#trackingPage .tracking-group-table td:nth-child(5){width:23%}
+      #budgetPage .budget-group-table{min-width:560px!important;}
+      #budgetPage .budget-group-table th:nth-child(1),#budgetPage .budget-group-table td:nth-child(1){width:32%}
+      #budgetPage .budget-group-table th:nth-child(2),#budgetPage .budget-group-table td:nth-child(2){width:27%}
+      #budgetPage .budget-group-table th:nth-child(3),#budgetPage .budget-group-table td:nth-child(3){width:18%}
+      #budgetPage .budget-group-table th:nth-child(4),#budgetPage .budget-group-table td:nth-child(4){width:23%}
+      #trackingPage .tracking-group-table thead,#budgetPage .budget-group-table thead{position:static;width:auto;height:auto;padding:0;margin:0;overflow:visible;clip:auto;white-space:normal;border:0}
+      #trackingPage .tracking-group-table tbody,#budgetPage .budget-group-table tbody{display:table-row-group;gap:0;padding:0}
+      #trackingPage .tracking-group-table tbody tr,#budgetPage .budget-group-table tbody tr{display:table-row;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+      #trackingPage .tracking-group-table tbody td,#budgetPage .budget-group-table tbody td{display:table-cell;min-width:0;padding:10px 8px;border-bottom:1px solid #f0f2f0;white-space:normal;overflow-wrap:anywhere;text-align:left;font-size:12px;line-height:1.35;vertical-align:middle}
+      #trackingPage .tracking-group-table tbody td::before,#budgetPage .budget-group-table tbody td::before{display:none;content:none}
+      #trackingPage .tracking-group-table th,#budgetPage .budget-group-table th{padding:10px 8px;font-size:10px;letter-spacing:.25px;white-space:normal}
+      #trackingPage .tracking-group-table td:first-child,#budgetPage .budget-group-table td:first-child{overflow-wrap:anywhere}
+      #budgetPage .budget-group-table .cell-input{min-width:105px;}
+      #budgetPage .budget-group-table .inline-btn{padding:7px 8px;font-size:11px;}
+    }
   </style>
 </head>
 <body>
