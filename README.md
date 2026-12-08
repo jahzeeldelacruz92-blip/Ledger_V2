@@ -10,6 +10,8 @@ This folder is a mobile PWA build of the existing Everyday Ledger tracker. It ke
 
 The app saves its data in that browser's local storage. It does not synchronize to the desktop copy or Google Sheets automatically. The app password is a local screen lock and does not encrypt the stored finance data.
 
+All Amount fields accept addition and subtraction expressions such as `1+1` or `1,000-250`; the result is calculated when you leave the field and saved as a number.
+
 ## Notes
 
 - This is an installable web app, not a signed native iOS `.ipa` package. Native iOS builds require Apple signing credentials and Apple build tooling.
