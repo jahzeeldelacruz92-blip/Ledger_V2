@@ -1,6 +1,6 @@
 {
-  "name": "Everyday Ledger — Personal Finance",
-  "short_name": "Ledger",
+  "name": "Pinance (Personal Finance)",
+  "short_name": "Pinance",
   "description": "A private personal finance tracker for income, spending, budgets, savings, and records.",
   "start_url": "./index.html",
   "scope": "./",
