@@ -1,19 +1,15 @@
-# Pinance (Personal Finance) for iPhone and iPad
+# Pinance mobile web app
 
-This folder is a mobile PWA build of the personal finance tracker. It keeps the same transaction, database, tracking, budget, accounts, savings, records, KPI, import, and export features. The mobile build adds iOS home-screen metadata, safe-area spacing, a horizontally scrollable bottom navigation bar, labeled two-column cards for most tables on narrow screens, with readable horizontally scrollable tables for Tracking and Budget, and offline caching.
+Open `index.html` from an HTTPS host for the installable mobile web app experience. On iPhone/iPad, open the hosted site in Safari and use Share → Add to Home Screen.
 
-## Install on iPhone or iPad
+## Data and profiles
 
-1. Publish the contents of this folder to a static HTTPS host. The host must serve `index.html`, `manifest.webmanifest`, `sw.js`, and the `icons` folder from the same directory.
-2. On the iPhone/iPad, open the HTTPS address in Safari.
-3. Tap **Share**, choose **Add to Home Screen**, then tap **Add**.
+The app stores profile data locally in the current browser. Each profile has its own transactions, budgets, accounts, savings, categories, and Records. Excel export/import applies only to the active profile. The active profile and currency remain visible in the header. The Undo button reverses saved changes during the current session.
 
-The app saves data in that browser's local storage. Admin profiles keep transactions, budgets, accounts, savings, and Records in separate local datasets; exports include only the currently open profile. The active profile name and currency stay visible in the header. The global Undo button reverses saved data changes, including imports, during the current session. Database filters include From, To, and Category; account names use distinct colors. It does not synchronize to the desktop copy or Google Sheets automatically. The app password is a local screen lock and does not encrypt the stored finance data.
+## Excel source workbook
 
-All Amount fields accept addition and subtraction expressions such as `1+1` or `1,000-250`; the result is calculated when you leave the field and saved as a number.
+In Admin, choose **Create / save Excel source** once per profile. Pinance creates a password-protected `.xlsx` workbook with the same data sheets as Excel export plus profile and refresh details. Its password is the current Pinance password.
 
-## Notes
+For each refresh, choose **Refresh from saved file**. Some browsers can retain a selected file handle, but embedded browsers such as the ChatGPT in-app browser may ask you to select and authorize the workbook on every refresh. Pinance cannot override that browser permission policy. iPhone/iPad Safari also requires selecting the workbook each time and may download the refreshed workbook for you to save over the source.
 
-- This is an installable web app, not a signed native iOS `.ipa` package. Native iOS builds require Apple signing credentials and Apple build tooling.
-- The app currently includes all existing tracker features; it does not connect to a Google account.
-- For backup or transfer, use the Excel export/import features in Admin.
+File access is local to each browser/device and does not sync with the workbook. A device with existing profile data and no refresh history asks whether to load the selected workbook or merge it with local data. Conflicting edits resolve to the newer saved snapshot. Each profile needs its own source workbook. If you change the Pinance password, the next refresh can re-encrypt the source workbook with the new password.

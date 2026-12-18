@@ -1,5 +1,5 @@
-const CACHE_NAME = 'pinance-mobile-v8';
-const CORE_FILES = ['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png', './icons/ledger-192.png', './icons/ledger-512.png'];
+const CACHE_NAME = 'pinance-mobile-v17';
+const CORE_FILES = ['./', './index.html', './manifest.webmanifest', './xlsx-populate.min.js', './icons/apple-touch-icon.png', './icons/ledger-192.png', './icons/ledger-512.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE_FILES)));
